@@ -13,7 +13,7 @@
 
 ## 구성
 
-- `index.html`: 한국어 소개, 대표 작업물 3개, Pre-AI Work 2020 사례 2개, 제공 서비스, 이메일 문의와 LinkedIn 프로필 링크
+- `index.html`: 한국어 소개, 대표 작업물 3개, Pre-AI Work 2020 사례 2개, 제공 서비스, 검색·대규모 데이터 경력, 이메일 문의와 LinkedIn 프로필 링크
 - `en.html`: 영문 페이지. 두 페이지 상단의 KO/EN 링크로 언어 전환
 - `style.css`: 반응형 디자인과 모션 접근성 설정
 - `script.js`: 작업물 분류 필터와 접근성 상태 알림
@@ -30,7 +30,7 @@ GitHub Pages 게시 시 이 폴더의 내용을 게시 루트로 사용합니다
 - AIR: https://docs.iragentair.com/ — 2026-12-05 브라우저에서 기능 설명과 공개 합성 예시 화면 확인.
 - Jjalrang’s Insight: https://www.youtube.com/@jjalrang-insight-en — 2026-12-05 브라우저에서 채널명·소개·대표 영상 확인.
 - 작은 디테일의 이유: https://www.youtube.com/@small-details-kr — 2026-12-05 브라우저에서 채널명·소개·대표 영상 확인.
-- LinkedIn: https://www.linkedin.com/in/jonghyeok-park-ba8b58177/ — 연결된 브라우저에서 로그인 화면으로 이동하여 경력 본문 확인 보류. 제공된 URL만 링크했습니다.
+- LinkedIn: https://www.linkedin.com/in/jonghyeok-park-ba8b58177/ — 2026-12-05 사용자가 열어 둔 Chrome의 프로필 소개·경력에서 확인. 일 100만 건 이상 검색 쿼리, 일 1,000만 건 이상 Kafka 메시지 처리 인덱서, 1,000만 개 이상 상품 배치, 검색 모듈 속도 10% 이상 개선과 관련 기술을 반영했습니다. 수치는 본인 프로필 기재 성과이며 별도 운영 로그 검증 수치가 아닙니다.
 
 ## 이미지 원본
 
@@ -46,4 +46,4 @@ GitHub Pages 게시 시 이 폴더의 내용을 게시 루트로 사용합니다
 - 320px·390px·1440px에서 가로 넘침이 없음을 확인했습니다.
 - 필터를 실제 클릭하여 전체 3개 / 웹 개발 1개 / 영상 자동화 2개 표시와 접근성 상태 문구를 확인했습니다.
 - 이미지 3개와 폰트 로딩, 로컬 리소스, 섹션 앵커, JavaScript 문법을 확인했습니다.
-- LinkedIn 로그인 후 경력 검토는 진행하지 않았습니다.
+- 검색·데이터 경력은 열린 Chrome의 LinkedIn 프로필 본문과 대조했습니다. 현재 재직 상태를 단정하지 않고 이전 경력으로 표시합니다.
