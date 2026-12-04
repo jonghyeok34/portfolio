@@ -49,3 +49,7 @@
  :lang(en) .contact-asterisk{font-size:42px}
  :lang(en) .automation-node strong{font-size:24px}
 }
+
+.contact-actions{display:flex;flex-direction:column;align-items:stretch;gap:12px;flex-shrink:0}
+.contact-email{font-size:13px;color:var(--paper);text-align:center;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+@media(max-width:760px){.contact-actions{width:100%}}
