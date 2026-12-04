@@ -16,8 +16,8 @@ filters.forEach((button) => {
       if (!project.hidden) count += 1;
     });
     if (document.documentElement.lang === 'en') {
-      const label = category === 'all' ? 'all' : category;
-      status.textContent = `Showing ${count} ${label} project${count === 1 ? '' : 's'}`;
+      const label = category === 'all' ? `all ${count}` : `${count} ${category}`;
+      status.textContent = `Showing ${label} project${count === 1 ? '' : 's'}`;
     } else {
       const label = category === 'all' ? '전체' : category === 'web' ? '웹 개발' : '영상 자동화';
       status.textContent = `${label} 작업물 ${count}개`;
