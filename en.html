@@ -13,14 +13,13 @@
   <link rel="alternate" hreflang="en" href="./en.html">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./style.css">
-  <script src="./script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="header wrap">
     <a class="brand" href="#" aria-label="Jonghyeok Park home"><span class="brand-mark">jp<span>↗</span></span><span>JONGHYEOK PARK</span></a>
     <nav aria-label="Main navigation">
-      <a href="#work">Work<span>03</span></a>
+      <a href="#work">Featured</a>
       <a href="#services">Services</a>
       <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
       <a class="language-switch" href="./index.html" lang="ko" hreflang="ko" aria-label="한국어 버전 보기">KO</a>
@@ -37,6 +36,8 @@
         <div class="hero-footnote"><span class="line"></span><span>WEB DEVELOPMENT / AI AUTOMATION / VIDEO</span></div>
       </div>
 
+      <div class="experience-proof hero-proof"><dl class="experience-metrics"><div><dt>Search queries per day</dt><dd>1M<span>+</span></dd></div><div><dt>Kafka messages processed per day</dt><dd>10M<span>+</span></dd></div><div><dt>Search processing speed improvement</dt><dd>10%<span>+</span></dd></div></dl><p class="experience-note">System scale and improvements from previous engineering roles, as listed on my LinkedIn profile.</p></div>
+
       <div class="workflow" aria-label="A workflow connecting ideas to web products and video content">
         <div class="workflow-top"><span><i></i> FROM IDEA TO IMPACT</span><span>FIG. 01</span></div>
         <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
@@ -49,13 +50,10 @@
       </div>
     </section>
 
-    <div class="capability-strip"><div class="wrap"><span>WEB SERVICES</span><i>✳</i><span>AI WORKFLOWS</span><i>✳</i><span>CONTENT SYSTEMS</span><i>✳</i><span>BUILT & OPERATED</span></div></div>
-
     <section class="work-section wrap" id="work" aria-labelledby="work-title">
-      <div class="section-top"><div><p class="eyebrow">01 / SELECTED WORK</p><h2 id="work-title">Built, <span>not just imagined.</span></h2></div><p class="section-description">Projects I develop and run.<br>Explore the products and watch the content.</p></div>
-      <div class="work-toolbar"><div class="filters" role="group" aria-label="Filter projects"><button type="button" class="filter active" data-filter="all" aria-pressed="true">All <span>03</span></button><button type="button" class="filter" data-filter="web" aria-pressed="false">Web <span>01</span></button><button type="button" class="filter" data-filter="video" aria-pressed="false">Video <span>02</span></button></div><span class="work-toolbar-note">A FEW THINGS I'VE BUILT ↙</span></div>
+      <div class="section-top"><div><p class="eyebrow">01 / FEATURED PROJECT</p><h2 id="work-title">A product <span>in operation.</span></h2></div><p class="section-description">A featured project connecting AI and business workflows.<br>Explore AIR and its real-world features.</p></div>
       <div class="project-grid">
-        <article class="project project-air" data-category="web">
+        <article class="project project-air">
           <a class="air-visual" href="https://docs.iragentair.com/" target="_blank" rel="noopener noreferrer" aria-label="Explore the AIR guide in Korean (opens in a new tab)">
             <div class="air-visual-heading"><span class="air-wordmark"><span aria-hidden="true">✳</span> AIR</span><span>AI FOR INVESTOR RELATIONS</span></div>
             <div class="browser-frame"><div class="browser-bar"><span class="browser-dots">● ● ●</span><span>iragentair.com</span><span aria-hidden="true">↗</span></div><img src="./assets/air-chat.png" alt="AIR investor relations chatbot showing English answers and source citations using synthetic demo data" width="1280" height="889" loading="lazy"></div>
@@ -64,41 +62,46 @@
           </a>
           <div class="project-content air-content"><div class="project-meta"><span>01 / WEB DEVELOPMENT</span><span class="project-type">WEB APP</span></div><h3>AIR<span class="title-period">.</span></h3><p class="project-subtitle">Investor relations, connected</p><p class="project-description">A web application connecting investor relations workflows: AI answers grounded in company materials, document review, and publishing in Korean and English.</p><div class="tags"><span>AI chatbot</span><span>Workflow automation</span><span>Bilingual publishing</span></div><a class="project-link" href="https://docs.iragentair.com/" target="_blank" rel="noopener noreferrer">Explore the guide (Korean) <span aria-hidden="true">↗</span></a></div>
         </article>
+      </div>
+      <div class="work-jumps"><a href="#experience">Search & data experience ↓</a><a href="#video-work">Video automation projects ↓</a></div>
+    </section>
 
-        <article class="project project-video" data-category="video">
+    <section class="about-section wrap" id="experience" aria-labelledby="about-title">
+      <div><p class="eyebrow">02 / ENGINEERING EXPERIENCE</p><h2 id="about-title">Search. Data. Scale.<br>Built for production<span class="title-period">.</span></h2></div>
+      <div class="about-copy"><p>Backend and search engineering,<br>applied to products and automation.</p><p class="muted">At Buzzni, I rebuilt and operated search modules and indexers, and improved similar-product update jobs covering over 10 million products. My experience spans Elasticsearch and Kafka pipelines, plus distributed jobs on Kubernetes.</p><p class="muted">From real-time updates and batch processing to caching, query optimization, and deployment, I design around how your data moves and how your service runs.</p><div class="tags expertise-tags"><span>Elasticsearch</span><span>Kafka</span><span>Python</span><span>Java · Spring Boot</span><span>Kubernetes</span></div><a class="text-link" href="https://www.linkedin.com/in/jonghyeok-park-ba8b58177/" target="_blank" rel="noopener noreferrer">View experience on LinkedIn <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="services-section" id="services" aria-labelledby="services-title"><div class="wrap">
+      <div class="section-top"><div><p class="eyebrow">03 / WHAT I CAN HELP WITH</p><h2 id="services-title">What you need.<br><span>Built to work.</span></h2></div><p class="section-description">A new product or a task you repeat every day.<br>Designed and built around your goals.</p></div>
+      <div class="service-grid">
+        <article class="service"><div class="service-heading"><span class="service-icon" aria-hidden="true">&lt;/&gt;</span><span>01</span></div><h3>Web & backend development</h3><p>Turn your idea into a web product<br class="desktop-break"> people can use.</p><ul><li>Brand and product websites</li><li>MVPs and internal tools</li><li>AI features and API integrations</li></ul></article>
+        <article class="service"><div class="service-heading"><span class="service-icon" aria-hidden="true">⌕</span><span>02</span></div><h3>Search & data engineering</h3><p>Improve search performance and data flow,<br class="desktop-break"> with processing built for your scale.</p><ul><li>Elasticsearch search and performance tuning</li><li>Kafka data pipelines</li><li>Large-scale batch jobs and indexers</li></ul></article>
+        <article class="service"><div class="service-heading"><span class="service-icon" aria-hidden="true">↻</span><span>03</span></div><h3>AI & workflow automation</h3><p>Connect repetitive steps so your team<br class="desktop-break"> can focus on the work that matters.</p><ul><li>Data collection and document processing</li><li>AI chatbots and task assistants</li><li>Automated workflows with human review</li></ul></article>
+        <article class="service"><div class="service-heading"><span class="service-icon" aria-hidden="true">▷</span><span>04</span></div><h3>Video automation</h3><p>Build a repeatable process that turns<br class="desktop-break"> content ideas into finished videos.</p><ul><li>Script, voice, and caption workflows</li><li>Template-based video production</li><li>Korean and English content production</li></ul></article>
+      </div>
+    </div></section>
+
+    <section class="work-section video-section wrap" id="video-work" aria-labelledby="video-title">
+      <div class="section-top"><div><p class="eyebrow">04 / VIDEO AUTOMATION</p><h2 id="video-title">Content, <span>with a repeatable process.</span></h2></div><p class="section-description">Independent channels in Korean and English.<br>Video automation put into practice.</p></div>
+      <div class="project-grid">
+        <article class="project project-video">
           <a class="video-visual jjalrang-visual" href="https://www.youtube.com/watch?v=fQiCNRfpZu4" target="_blank" rel="noopener noreferrer" aria-label="Watch a Jjalrang’s Insight video (opens in a new tab)"><img src="./assets/jjalrang-ai.jpg" alt="Thumbnail for If AI Does Everything, What Will We Do? by Jjalrang’s Insight" width="1280" height="720" loading="lazy"><span class="video-badge">ENGLISH / EXPLAINER</span><span class="video-play" aria-hidden="true">▶</span></a>
           <div class="project-content"><div class="project-meta"><span>02 / VIDEO AUTOMATION</span><span class="project-type">YOUTUBE · EN</span></div><h3>Jjalrang’s Insight<span class="title-period">.</span></h3><p class="project-description">An English-language explainer channel exploring money, history, AI, and the future. Research and storytelling come together in published video content.</p><div class="tags"><span>Video automation</span><span>English content</span><span>Channel operations</span></div><a class="project-link" href="https://www.youtube.com/@jjalrang-insight-en" target="_blank" rel="noopener noreferrer">Explore the channel <span aria-hidden="true">↗</span></a></div>
         </article>
 
-        <article class="project project-video" data-category="video">
+        <article class="project project-video">
           <a class="video-visual details-visual" href="https://www.youtube.com/watch?v=FbLsEKPbac4" target="_blank" rel="noopener noreferrer" aria-label="Watch a Small Details video in Korean (opens in a new tab)"><img src="./assets/small-details.jpg" alt="Thumbnail for a Korean explainer on why electric vehicle tires contain foam" width="1280" height="720" loading="lazy"><span class="video-badge">KOREAN / EVERYDAY SCIENCE</span><span class="video-play" aria-hidden="true">▶</span></a>
           <div class="project-content"><div class="project-meta"><span>03 / VIDEO AUTOMATION</span><span class="project-type">YOUTUBE · KR</span></div><h3>Small Details<span class="title-period">.</span></h3><p class="project-description">A Korean-language explainer channel about the science behind everyday objects. Small holes, grooves, and shapes become the starting point for a story.</p><div class="tags"><span>Video automation</span><span>Educational content</span><span>Channel operations</span></div><a class="project-link" href="https://www.youtube.com/@small-details-kr" target="_blank" rel="noopener noreferrer">Explore the channel <span aria-hidden="true">↗</span></a></div>
         </article>
       </div>
-      <p id="filter-status" class="sr-only" aria-live="polite">Showing all 3 projects</p>
     </section>
 
     <section class="earlier-section wrap" id="earlier-work" aria-labelledby="earlier-title">
-      <div class="earlier-heading"><div><p class="eyebrow"><span class="archive-dot" aria-hidden="true"></span> PRE-AI WORK <span class="archive-year">2020</span></p><h2 id="earlier-title">Building and automating.<br><span>Before the AI wave.</span></h2></div><p class="section-description">Web applications and workflow tools from 2020.<br>The foundations of the work I do today.</p></div>
+      <div class="earlier-heading"><div><p class="eyebrow"><span class="archive-dot" aria-hidden="true"></span> PRE-AI WORK <span class="archive-year">2020</span></p><h2 id="earlier-title">Where the work <span>started.</span></h2></div><p class="section-description">Web applications and workflow tools from 2020.<br>The foundations of the work I do today.</p></div>
       <div class="earlier-grid">
         <article class="earlier-card"><div class="earlier-meta"><span>01 / WEB APPLICATION</span><span aria-hidden="true">&lt;/&gt;</span></div><h3>Loan-transfer platform & admin tools</h3><p>Contributed to the service backend and admin interface, including statistics dashboards, search, administrator management, and real-time notifications.</p><div class="earlier-stack">Vue · Dashboards · WebSocket notifications<br>Java · Spring Boot · JPA</div><div class="earlier-links"><a href="https://jonghyeok34.notion.site/92f59235a8bb4eeab13aed1605e8579f" target="_blank" rel="noopener noreferrer">Frontend notes ↗</a><a href="https://jonghyeok34.notion.site/a12ae0325e114a31af7bacf0dcca7153" target="_blank" rel="noopener noreferrer">Backend notes ↗</a></div></article>
         <article class="earlier-card"><div class="earlier-meta"><span>02 / DESKTOP AUTOMATION</span><span aria-hidden="true">↻</span></div><h3>EML generation tool</h3><p>Automated repetitive EML file generation with Python. Connected a PyQt interface to Selenium, with parallel processing and packaging as a Windows executable.</p><div class="earlier-stack">Python · PyQt · Selenium<br>Parallel processing · PyInstaller</div><div class="earlier-links"><a href="https://jonghyeok34.notion.site/eml-58c4d95243db47a2859968f502297b6d" target="_blank" rel="noopener noreferrer">Implementation notes ↗</a></div></article>
       </div><span class="archive-language">PROJECT NOTES IN KOREAN</span>
-    </section>
-
-    <section class="services-section" id="services" aria-labelledby="services-title"><div class="wrap">
-      <div class="section-top"><div><p class="eyebrow">02 / WHAT I CAN HELP WITH</p><h2 id="services-title">What you need.<br><span>Built to work.</span></h2></div><p class="section-description">A new product or a task you repeat every day.<br>Designed and built around your goals.</p></div>
-      <div class="service-grid">
-        <article class="service"><div class="service-heading"><span class="service-icon" aria-hidden="true">&lt;/&gt;</span><span>01</span></div><h3>Web development</h3><p>Turn your idea into a web product<br class="desktop-break"> people can use.</p><ul><li>Brand and product websites</li><li>MVPs and internal tools</li><li>Elasticsearch search and performance tuning</li><li>AI features and API integrations</li></ul></article>
-        <article class="service"><div class="service-heading"><span class="service-icon" aria-hidden="true">↻</span><span>02</span></div><h3>AI & workflow automation</h3><p>Connect repetitive steps so your team<br class="desktop-break"> can focus on the work that matters.</p><ul><li>Data collection and document processing</li><li>Kafka pipelines and large-scale batch jobs</li><li>AI chatbots and task assistants</li><li>Automated workflows with human review</li></ul></article>
-        <article class="service"><div class="service-heading"><span class="service-icon" aria-hidden="true">▷</span><span>03</span></div><h3>Video automation</h3><p>Build a repeatable process that turns<br class="desktop-break"> content ideas into finished videos.</p><ul><li>Script, voice, and caption workflows</li><li>Template-based video production</li><li>Korean and English content production</li></ul></article>
-      </div>
-    </div></section>
-
-    <section class="about-section wrap" id="experience" aria-labelledby="about-title">
-      <div><p class="eyebrow">03 / ENGINEERING EXPERIENCE</p><h2 id="about-title">Search. Data. Scale.<br>Built for production<span class="title-period">.</span></h2></div>
-      <div class="about-copy"><p>Backend and search engineering,<br>applied to products and automation.</p><p class="muted">At Buzzni, I rebuilt and operated search modules and indexers, and improved similar-product update jobs covering over 10 million products. My experience spans Elasticsearch and Kafka pipelines, plus distributed jobs on Kubernetes.</p><p class="muted">From real-time updates and batch processing to caching, query optimization, and deployment, I design around how your data moves and how your service runs.</p><div class="tags expertise-tags"><span>Elasticsearch</span><span>Kafka</span><span>Python</span><span>Java · Spring Boot</span><span>Kubernetes</span></div><a class="text-link" href="https://www.linkedin.com/in/jonghyeok-park-ba8b58177/" target="_blank" rel="noopener noreferrer">View experience on LinkedIn <span aria-hidden="true">↗</span></a></div>
-      <div class="experience-proof"><dl class="experience-metrics"><div><dt>Search queries per day</dt><dd>1M<span>+</span></dd></div><div><dt>Kafka messages processed per day</dt><dd>10M<span>+</span></dd></div><div><dt>Search processing speed improvement</dt><dd>10%<span>+</span></dd></div></dl><p class="experience-note">System scale and improvements from previous engineering roles, as listed on my LinkedIn profile.</p></div>
     </section>
 
     <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="wrap contact-inner"><p class="eyebrow">HAVE SOMETHING IN MIND?</p><div class="contact-heading"><h2 id="contact-title">Let’s talk about<br>your next project.</h2><span class="contact-asterisk" aria-hidden="true">✳</span></div><div class="contact-bottom"><p>Tell me what you want to build or which repetitive task is slowing you down.<br>We’ll start with where you are and what you need.</p><div class="contact-actions"><a class="button button-lime" href="mailto:jonghyeok34.work@gmail.com">Email me <span aria-hidden="true">↗</span></a><a class="contact-email" href="mailto:jonghyeok34.work@gmail.com">jonghyeok34.work@gmail.com</a><a class="contact-linkedin" href="https://www.linkedin.com/in/jonghyeok-park-ba8b58177/" target="_blank" rel="noopener noreferrer">LinkedIn profile <span aria-hidden="true">↗</span></a></div></div></div></section>
