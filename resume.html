@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>박종혁 — AI 엔지니어 · 8년 차 백엔드 개발자</title>
+<style>
+:root{--ink:#13241f;--text:#364942;--green:#006644;--faint:#536860;--line:#d5dfda;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}
+html{scroll-padding:26px}
+body{margin:0 auto;padding:0 44px;max-width:1168px;color:var(--ink);background:white;font:16px/1.7 Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;letter-spacing:-.022em;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,dl,dd,ul{margin:0}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:3px solid #b27500;outline-offset:4px}
+header,nav,.brand,.actions,.links,footer,.title,.role{display:flex;align-items:center;gap:18px}
+header,footer,.title,.role{justify-content:space-between}
+header{height:78px;border-bottom:1px solid var(--line)}
+.brand{gap:12px;font:600 12px var(--mono);letter-spacing:.12em}
+.brand b{font:700 17px Arial;letter-spacing:-.07em;background:var(--green);color:white;border-radius:7px;padding:7px 9px}
+nav{gap:28px;font-size:14px;font-weight:600}
+.download{display:flex;align-items:center;gap:9px;padding:10px 16px;border:0;color:white;background:var(--green);border-radius:6px;font:inherit;line-height:1.5;cursor:pointer}
+.download:hover{background:#003b2a}
+.hero{display:grid;grid-template-columns:1.58fr 1fr;gap:6%;align-items:center;padding:52px 0}
+.kicker{font-size:19px;line-height:1.4;font-weight:700;color:var(--green)}
+h1{font-size:clamp(48px,5.1vw,72px);line-height:1.18;letter-spacing:-.07em;margin:11px 0 19px}
+h1 span{margin-left:18px;font:500 22px/1.4 Arial;color:var(--faint);letter-spacing:-.025em;white-space:nowrap}
+.intro{font-size:19px;max-width:550px;line-height:1.68;color:var(--text);text-wrap:pretty}
+.links,.actions{flex-wrap:wrap;gap:8px 21px;font-size:14px;font-weight:600;color:var(--green)}
+.links{margin-top:24px}
+.links a:first-child{color:var(--ink);letter-spacing:0}
+a[href^="https"]:after{content:" ↗";font:normal 1em Arial}
+.path{background:#093d31;color:white;padding:26px 30px;border-radius:14px;list-style:none}
+.path a{display:block;position:relative;padding:0 0 18px 24px}
+.path li:last-child a{padding-bottom:0}
+.path a:before,.path li:not(:last-child) a:after{content:"";position:absolute;top:5px;left:0;width:9px;height:9px;background:#aac8bc;border-radius:50%}
+.path li:first-child a:before{background:#beef8a;box-shadow:0 0 0 4px #32614a}
+.path li:not(:last-child) a:after{top:14px;bottom:-5px;width:1px;height:auto;left:4px;background:#548375}
+.path span,.date{color:var(--faint);font:500 14px/1.5 var(--mono);letter-spacing:-.035em;white-space:nowrap}
+.path span{display:block;color:#c5ded5;font-size:13px;margin-bottom:2px}
+.path li:first-child span{color:#c9f89b}
+.path b{font-size:18px;margin-right:12px}
+.path a{font-size:15px}
+section{padding:37px 0 42px;border-top:2px solid var(--ink)}
+.label{font:600 12px/1.5 var(--mono);letter-spacing:.1em;color:var(--green)}
+.title{align-items:baseline;margin:7px 0}
+h2{font-size:32px;letter-spacing:-.045em;line-height:1.35}
+.stack{font-size:15px;color:var(--faint);letter-spacing:.005em}
+.summary{font-size:18px;margin:18px 0 20px;max-width:860px;color:var(--text)}
+.actions{margin-bottom:24px}
+.details>div,article,.edu{display:grid;grid-template-columns:24% 1fr;gap:22px;padding:20px 0;border-top:1px solid var(--line)}
+dt,h3{font-size:18px;font-weight:700;line-height:1.55;letter-spacing:-.035em}
+dt span{display:block;font:500 12px/1.6 var(--mono);letter-spacing:0;color:var(--green)}
+dd,article ul,.edu p{color:var(--text)}
+strong{color:var(--ink)}
+.review{padding:22px 26px;background:#eef6f0;border-radius:10px;display:grid;grid-template-columns:24% 1fr;gap:10px 10px;margin-top:9px}
+.review p{color:var(--text)}
+.review strong{display:block;color:var(--green);font-size:32px;line-height:1.35;margin-top:6px;letter-spacing:-.04em}
+#experience{padding-bottom:0}
+#experience h2{margin:7px 0 22px}
+article{padding:28px 0}
+article h3{font-size:24px}
+article .date{display:block;margin-top:6px}
+.role{justify-content:start;font-size:18px;font-weight:700}
+article .stack{margin:3px 0 14px}
+article ul{padding-left:18px}
+li::marker{color:var(--green)}
+article li+li{margin-top:8px}
+.edu{padding:26px 0}
+.edu h2{font-size:20px}
+.edu p{display:flex;flex-wrap:wrap;gap:5px 26px}
+footer{padding:24px 0 35px;color:var(--faint);font-size:14px;border-top:1px solid var(--line);flex-wrap:wrap}
+@media screen and (max-width:1000px){
+body{padding:0 30px}.hero{gap:4%;grid-template-columns:1.42fr 1fr}.path{padding:23px 19px}.path a{font-size:14px}.intro{font-size:17px}.links{gap:6px 15px}.links a:first-child{width:100%}
+}
+@media screen and (max-width:780px){
+body{padding:0 22px}header{height:68px}nav{gap:17px;font-size:13px}.brand span{display:none}.download{padding:9px 12px}.hero{display:block;padding:32px 0}.kicker{font-size:17px}h1{margin:9px 0 14px}h1 span{font-size:17px;margin-left:12px}.intro{font-size:16px}.links{margin:15px 0 23px}
+.path{padding:15px 18px;border-radius:10px}.path a{display:flex;align-items:center;flex-wrap:wrap;gap:0 9px;padding:0 0 10px 18px}.path span{font-size:12px;margin:0;min-width:106px}.path b{font-size:15px;margin:0}.path a:before{top:8px}.path li:not(:last-child) a:after{top:17px;bottom:-8px}
+section{padding:26px 0}.title{display:block}.date{display:block;font-size:13px;margin-top:5px}h2{font-size:26px}.summary{font-size:16px;margin:13px 0}.stack{font-size:14px}.actions{gap:9px 15px;margin-bottom:18px}
+.details>div,article,.edu,.review{display:block}.details>div{padding:16px 0}dt,.review h3,.edu h2{margin-bottom:6px}.review{padding:18px}.review strong{display:inline;margin-left:9px;font-size:21px}
+article{padding:20px 0}article>div:first-child{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:6px}article h3{font-size:22px}.role{font-size:17px}footer{font-size:13px;gap:8px}
+}
+@media screen and (max-width:480px){
+.path a{display:block;padding:0 0 10px 20px}.path b{margin-right:10px}.path a:before{top:5px}.path li:not(:last-child) a:after{top:14px;bottom:-5px}.path span{font-size:11.5px}.path{padding:16px 19px}.kicker{font-size:16px}.hero{padding:28px 0}.label{font-size:11px}h2{font-size:23px}
+}
+@media screen and (max-width:374px){
+body{padding:0 16px}nav{gap:12px}.download svg{display:none}h1{font-size:42px}h1 span{font-size:15px}.actions{font-size:13px}.path a{font-size:13px}
+}
+@page{size:A4;margin:17mm}
+@media print{
+*{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body{padding:0;font-size:10.5pt;line-height:1.65}header,footer,.path{display:none}.hero{display:block;padding:0 0 6mm}.kicker{font-size:12pt}h1{font-size:30pt;margin:2mm 0}h1 span{font-size:14pt}.intro{font-size:11pt;max-width:none}.links,.actions{font-size:9.5pt;gap:5mm;margin:3mm 0 0}
+section{padding:6mm 0}.label{font-size:8.5pt}.title{margin:1.5mm 0}h2{font-size:19pt}.stack,.date{font-size:9.5pt}.summary{font-size:11pt;margin:3mm 0}.actions{margin-bottom:4mm}
+.details>div,article,.edu,.review{grid-template-columns:25% 1fr;gap:4mm;break-inside:avoid}.details>div{padding:3.2mm 0}dt,h3,.role{font-size:11pt}.review{break-before:page;margin:0 0 8mm;padding:5mm}.review strong{font-size:21pt}
+#experience h2{margin:2mm 0 5mm}article{padding:7mm 0}article h3{font-size:15pt}article .date{font-size:9pt}article .stack{margin:1mm 0 3mm}.edu{padding:6mm 0}.edu h2{font-size:13pt}
+}
+</style>
+</head>
+<body id="top">
+<header>
+  <a href="#top" class="brand" aria-label="박종혁 이력서 처음으로"><b>JP</b><span lang="en">RESUME</span></a>
+  <nav aria-label="이력서 목차"><a href="#air">AIR 프로젝트</a><a href="#experience">경력</a><a class="download" href="resume.pdf" download="박종혁-이력서.pdf" aria-label="이력서 PDF 저장"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>PDF 저장</a></nav>
+</header>
+<main>
+  <div class="hero">
+    <div>
+      <p class="kicker">AI 엔지니어 · 8년 차 백엔드 개발자</p>
+      <h1>박종혁<span lang="en">Jonghyeok Park</span></h1>
+      <p class="intro">기업 IR 자동화 서비스 <strong>AIR의 제품 운영 전반을 총괄합니다.</strong> 초기 제품 개발에 참여했고, AI 에이전트 설계부터 답변 품질 평가, 배포와 운영까지 직접 맡았습니다. 이전에는 피노텍에서 금융 서비스를, 버즈니에서 하루 100만 건 이상의 요청을 처리하는 검색 시스템을 개발했습니다.</p>
+      <div class="links">
+        <a href="mailto:jonghyeok34.work@gmail.com">jonghyeok34.work@gmail.com</a>
+        <a href="https://github.com/jonghyeok34">GitHub</a>
+        <a href="https://jonghyeok34.github.io/portfolio/">포트폴리오</a>
+        <a href="https://www.linkedin.com/in/jonghyeok-park-ba8b58177/">LinkedIn</a>
+      </div>
+    </div>
+    <ul class="path" aria-label="프로젝트 및 경력 바로가기">
+      <li><a href="#air"><span>2026.02 – 현재</span><b>AIR</b>제품 전체 운영 총괄</a></li>
+      <li><a href="#buzzni"><span>2022 – 2026</span><b>버즈니</b>검색 및 데이터 처리</a></li>
+      <li><a href="#finotek"><span>2019 – 2022</span><b>피노텍</b>금융 서비스 개발</a></li>
+    </ul>
+  </div>
+  <section id="air" aria-labelledby="air-title">
+    <p class="label" lang="en">01 / CURRENT PROJECT</p>
+    <div class="title"><h2 id="air-title">AIR · 기업 IR 업무의 AI 전환(AX)</h2><span class="date">프로젝트 기간 2026.02 – 현재</span></div>
+    <p class="stack">TypeScript, Next.js, PostgreSQL, Prisma, pgvector</p>
+    <p class="summary">초기 버전(MVP)에서 DART 공시 수집기와 IR 문서 생성 API를 구현했습니다. 이후 IR 담당자가 메뉴를 찾아 요청을 다시 입력할 필요 없이 대화창에서 FAQ 초안을 저장하고 공시 번역을 시작할 수 있게 했습니다.</p>
+    <div class="actions">
+      <a href="https://iragentair.com/about">서비스 소개</a>
+      <a href="https://docs.iragentair.com/guides/dashboard-ai-navigator">AI 내비게이터</a>
+      <a href="https://docs.iragentair.com/guides/investor-questions-publish-faq">투자자 질문 검토와 FAQ 작성</a>
+    </div>
+    <dl class="details">
+      <div><dt>에이전트 실행 권한<span lang="en">AI Agent</span></dt><dd>서버에서 입력값과 권한을 확인한 뒤 <strong>자료 조회 7종은 즉시 실행</strong>하고, FAQ 초안 저장·문서 생성·공시 번역 시작·챗봇 말투 변경은 <strong>담당자 확인 후 실행</strong>하도록 설계했습니다.</dd></div>
+      <div><dt>문서 검색과 추론<span lang="en">Agentic RAG</span></dt><dd>사용자가 문서를 선택한 경우, 복합 질문을 하위 질문으로 나누고 검색한 근거가 부족하면 추가로 검색하는 옵션을 구현했습니다.</dd></div>
+      <div><dt>IR 채팅 답변 평가<span lang="en">Evaluation</span></dt><dd>기업 10곳의 요약 자료와 FAQ를 바탕으로 <strong>사실 확인 120문항과 답변 보류 20문항</strong>을 구성했습니다. 생성 모델과 다른 계열의 모델로 답변이 검색 근거에 충실한지, 근거가 없을 때 답변을 보류하는지 평가했습니다.</dd></div>
+      <div><dt>운영 중 오탐 개선</dt><dd>표가 잘리거나 수치가 반올림돼 정상 답변 3건이 저신뢰로 분류됐습니다. FAQ 보완을 위한 미답변·부분 답변 선별을 사실 검증과 분리한 뒤 <strong>3건을 다시 평가해 모두 정상으로 확인</strong>했습니다.</dd></div>
+      <div><dt>영문 공시 품질 검증<span lang="en">Quality Check</span></dt><dd>담당자가 승인한 용어는 유지하고 동의어를 OpenDART 공식 용어로 통일했습니다. 보고서 한 건의 번역 초안에서 재무 항목 40개를 비교한 결과, 공식 영문 표기와 일치한 항목이 <strong>19개에서 33개</strong>로 늘었습니다.</dd></div>
+      <div><dt>배포와 운영 점검</dt><dd>IR 위키 검색 순위를 조정한 뒤 빌드와 <strong>공통 E2E 테스트 35건</strong>을 통과한 버전을 배포했습니다. 운영 버전과 릴리스 커밋을 대조하고 API 응답과 DB 연결을 확인했습니다.</dd></div>
+    </dl>
+    <div class="review">
+      <h3>코드 리뷰 설정 검증<strong>15종 탐지</strong></h3>
+      <div><p>테스트와 데이터베이스 등 분야별로 AI가 코드를 검토하도록 구성했습니다. 리뷰 도구에 과도한 권한을 주거나 커밋 검증을 누락하는 등 <b>리뷰 설정에 의도적으로 넣은 오류 15종</b>을 자동 검사로 모두 탐지했습니다.</p></div>
+    </div>
+  </section>
+  <section id="experience" aria-labelledby="experience-title">
+    <p class="label" lang="en">02 / EXPERIENCE</p>
+    <h2 id="experience-title">이전 경력</h2>
+    <article id="buzzni">
+      <div><h3>버즈니</h3><span class="date">2022 – 2026</span></div>
+      <div>
+        <p class="role">홈쇼핑모아 검색 및 백엔드 개발</p>
+        <p class="stack">Python, Elasticsearch, Kafka, MongoDB, Kubernetes</p>
+        <ul>
+          <li>하루 100만 건 이상의 검색 요청을 처리하는 모듈을 재개발했습니다. 캐시와 쿼리를 최적화해 <strong>처리 속도를 10% 이상</strong> 높였습니다.</li>
+          <li>하루 <strong>1,000만 건 이상</strong>의 Kafka 메시지를 처리하는 검색 인덱서를 재개발하고 운영했습니다. 데이터가 바뀌는 빈도에 따라 검색 점수를 실시간으로 갱신하거나 정기 배치로 처리했습니다.</li>
+          <li>상품 1,000만 개 이상의 유사 상품 정보를 갱신하는 배치를 재개발하고 Kubernetes에서 정기 작업과 데이터 처리 워커를 운영했습니다.</li>
+        </ul>
+      </div>
+    </article>
+    <article id="finotek">
+      <div><h3>피노텍</h3><span class="date">2019 – 2022</span></div>
+      <div>
+        <p class="role">금융 서비스 풀스택 개발</p>
+        <p class="stack">Java, Spring Boot, JPA, QueryDSL, Oracle, MySQL, Redis, Vue.js</p>
+        <ul>
+          <li>Oracle의 IN 조건과 JDBC 일괄 삽입을 활용해 대출 중개 시스템의 데이터 처리 시간을 <strong>3분에서 10초로</strong> 단축했습니다.</li>
+          <li>Spring Boot로 대환대출 플랫폼의 REST API를 개발하고 금융사 연동과 데이터 암호화를 구현했습니다.</li>
+          <li>매주 10회 이상 요청받던 통계를 경영팀이 직접 조회할 수 있게 Vue.js로 관리자 화면을 만들고 Spring WebSocket으로 실시간 알림을 연결했습니다.</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+  <section class="edu"><h2>학력 및 자격</h2><p><span>학점은행제 컴퓨터학과 전문학사</span><span>정보처리산업기사 (2020.08)</span></p></section>
+</main>
+<footer><a href="mailto:jonghyeok34.work@gmail.com">jonghyeok34.work@gmail.com</a><a href="#top">맨 위로 ↑</a></footer>
+</body>
+</html>

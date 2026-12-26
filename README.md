@@ -1,48 +1,21 @@
-# Jonghyeok Park — portfolio
+# 박종혁 · AI & Backend
 
-웹 개발·AI 업무 자동화·영상 자동화 외주를 위한 한국어·영어 포트폴리오입니다.
+기업 IR 자동화 서비스 AIR의 초기 개발과 제품 운영 총괄, 버즈니의 검색 시스템 개발 경험을 소개합니다.
 
-## 사이트
+[한국어 포트폴리오](https://jonghyeok34.github.io/portfolio/) · [English](https://jonghyeok34.github.io/portfolio/en.html) · [이력서](https://jonghyeok34.github.io/portfolio/resume.html) · [PDF](https://jonghyeok34.github.io/portfolio/resume.pdf)
 
-- 한국어: https://jonghyeok34.github.io/portfolio/
-- English: https://jonghyeok34.github.io/portfolio/en.html
+## AIR 개발 사례
 
-## 미리보기
+- IR 담당자가 대화창에서 FAQ 초안을 저장하고 공시 번역을 시작할 수 있도록 에이전트의 실행 권한과 확인 절차를 설계했습니다.
+- 기업 10곳의 자료를 활용해 사실 확인 120문항과 답변 보류 20문항으로 IR 채팅을 평가했습니다.
+- 운영 중 발생한 오탐 3건의 원인을 분석하고, 사실 검증과 미답변 선별을 분리한 뒤 다시 평가했습니다.
 
-이 폴더에서 `python3 -m http.server 5173`을 실행한 뒤 http://localhost:5173 에 접속합니다. 빌드나 패키지 설치가 필요 없습니다.
+[설계 설명과 합성 데이터 예제](https://github.com/jonghyeok34/ai-agent-air-showcase) · [AIR 서비스](https://iragentair.com/about) · [FAQ 초안 저장 화면](https://docs.iragentair.com/guides/dashboard-ai-navigator)
 
-## 구성
+## 로컬 미리보기
 
-- `index.html`: 소개·핵심 성과 → AIR → 검색·데이터 경력 → 제공 서비스 4종 → 영상 사례 2개 → Pre-AI Work → 문의 순서의 한국어 페이지
-- `en.html`: 영문 페이지. 두 페이지 상단의 KO/EN 링크로 언어 전환
-- `style.css`: 반응형 디자인과 모션 접근성 설정
-- `assets/`: 실제 공개 제품 예시 화면과 채널 썸네일
+저장소 루트에서 `python3 -m http.server 5173`을 실행하고 [미리보기](http://localhost:5173)를 엽니다. GitHub Pages는 `main` 브랜치의 루트에서 배포합니다.
 
-GitHub Pages 게시 시 이 폴더의 내용을 게시 루트로 사용합니다. 상대 경로를 사용하므로 저장소 하위 경로에서도 동작합니다. `main` 브랜치 루트를 GitHub Pages 게시 소스로 사용합니다.
-
-문의 이메일: `jonghyeok34.work@gmail.com` — 한국어·영문 페이지의 문의 버튼에 연결됩니다.
-
-## 콘텐츠 확인 사항
-
-사용자가 아래 작업물을 본인의 작업물로 확인했습니다. 확인되지 않은 경력·기술 스택·성과 수치는 기재하지 않았습니다. 서비스 항목은 외주 제공 범위의 시안 문구이며 실제 계약 범위는 협의가 필요합니다.
-
-- AIR: https://docs.iragentair.com/ — 2026-12-05 브라우저에서 기능 설명과 공개 합성 예시 화면 확인.
-- Jjalrang’s Insight: https://www.youtube.com/@jjalrang-insight-en — 2026-12-05 브라우저에서 채널명·소개·대표 영상 확인.
-- 작은 디테일의 이유: https://www.youtube.com/@small-details-kr — 2026-12-05 브라우저에서 채널명·소개·대표 영상 확인.
-- LinkedIn: https://www.linkedin.com/in/jonghyeok-park-ba8b58177/ — 2026-12-05 사용자가 열어 둔 Chrome의 프로필 소개·경력에서 확인. 일 100만 건 이상 검색 쿼리, 일 1,000만 건 이상 Kafka 메시지 처리 인덱서, 1,000만 개 이상 상품 배치, 검색 모듈 속도 10% 이상 개선과 관련 기술을 반영했습니다. 수치는 본인 프로필 기재 성과이며 별도 운영 로그 검증 수치가 아닙니다.
-
-## 이미지 원본
-
-- `air-chat.png`: https://docs.iragentair.com/product-screens/english-ir-abc-d83015c94/02-b-chat-wide-source-desktop.png — 가상 기업·합성 질의응답 제품 예시.
-- `jjalrang-ai.jpg`: https://i.ytimg.com/vi/fQiCNRfpZu4/hq720.jpg — If AI Does Everything, What Will We Do?
-- `small-details.jpg`: https://i.ytimg.com/vi/FbLsEKPbac4/hq720.jpg — 전기차 타이어 안에 스펀지가 붙어 있는 이유.
-
-폰트는 Google Fonts의 DM Sans와 Noto Sans KR을 사용하며, 연결이 불가능할 때 시스템 산세리프로 표시됩니다.
-
-## 시안 검증
-
-- 연결된 브라우저에서 1440px 데스크톱, 390px 모바일 화면을 확인했습니다.
-- 320px·390px·1440px에서 가로 넘침이 없음을 확인했습니다.
-- 대표 개발 사례와 영상 사례를 별도 섹션으로 분리해 필터 없이 모두 표시합니다.
-- 이미지 3개와 폰트 로딩, 로컬 리소스, 섹션 앵커을 확인했습니다.
-- 검색·데이터 경력은 열린 Chrome의 LinkedIn 프로필 본문과 대조했습니다. 현재 재직 상태를 단정하지 않고 이전 경력으로 표시합니다.
+- `index.html`과 `en.html`은 공통 스타일 `style.css`를 사용합니다. 한국어 페이지에는 `style-ko.css`를 추가로 적용합니다.
+- `resume.html`을 수정하면 인쇄용 스타일로 A4 PDF를 다시 생성해 `resume.pdf`와 함께 갱신합니다.
+- `assets/`에 포함된 AIR 화면은 [제품 가이드](https://docs.iragentair.com/)의 가상 기업 예시입니다. 영상 썸네일은 [Jjalrang’s Insight](https://www.youtube.com/@jjalrang-insight-en)와 [작은 디테일의 이유](https://www.youtube.com/@small-details-kr)에서 가져왔습니다.
